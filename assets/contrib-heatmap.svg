@@ -65,11 +65,11 @@
   <rect class="cell" x="103.5" y="112.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.126s" />
   <rect class="cell" x="103.5" y="128.0" width="13" height="13" rx="3" fill="#0e4429" style="animation-delay:0.140s" />
   <rect class="cell" x="103.5" y="144.0" width="13" height="13" rx="3" fill="#39d353" style="animation-delay:0.154s" />
-  <rect class="cell" x="103.5" y="160.0" width="13" height="13" rx="3" fill="#0e4429" style="animation-delay:0.168s" />
-  <rect class="cell" x="119.5" y="64.0" width="13" height="13" rx="3" fill="#006d32" style="animation-delay:0.098s" />
+  <rect class="cell" x="103.5" y="160.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.168s" />
+  <rect class="cell" x="119.5" y="64.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.098s" />
   <rect class="cell" x="119.5" y="80.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.112s" />
   <rect class="cell" x="119.5" y="96.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.126s" />
-  <rect class="cell" x="119.5" y="112.0" width="13" height="13" rx="3" fill="#0e4429" style="animation-delay:0.140s" />
+  <rect class="cell" x="119.5" y="112.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.140s" />
   <rect class="cell" x="119.5" y="128.0" width="13" height="13" rx="3" fill="#0e4429" style="animation-delay:0.154s" />
   <rect class="cell" x="119.5" y="144.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.168s" />
   <rect class="cell" x="119.5" y="160.0" width="13" height="13" rx="3" fill="#0e4429" style="animation-delay:0.182s" />
@@ -107,7 +107,7 @@
   <rect class="cell" x="199.5" y="112.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.210s" />
   <rect class="cell" x="199.5" y="128.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.224s" />
   <rect class="cell" x="199.5" y="144.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.238s" />
-  <rect class="cell" x="199.5" y="160.0" width="13" height="13" rx="3" fill="#0e4429" style="animation-delay:0.252s" />
+  <rect class="cell" x="199.5" y="160.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.252s" />
   <rect class="cell" x="215.5" y="64.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.182s" />
   <rect class="cell" x="215.5" y="80.0" width="13" height="13" rx="3" fill="#0e4429" style="animation-delay:0.196s" />
   <rect class="cell" x="215.5" y="96.0" width="13" height="13" rx="3" fill="#006d32" style="animation-delay:0.210s" />
@@ -118,7 +118,7 @@
   <rect class="cell" x="231.5" y="64.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.196s" />
   <rect class="cell" x="231.5" y="80.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.210s" />
   <rect class="cell" x="231.5" y="96.0" width="13" height="13" rx="3" fill="#006d32" style="animation-delay:0.224s" />
-  <rect class="cell" x="231.5" y="112.0" width="13" height="13" rx="3" fill="#0e4429" style="animation-delay:0.238s" />
+  <rect class="cell" x="231.5" y="112.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.238s" />
   <rect class="cell" x="231.5" y="128.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.252s" />
   <rect class="cell" x="231.5" y="144.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.266s" />
   <rect class="cell" x="231.5" y="160.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.280s" />
@@ -232,9 +232,9 @@
   <rect class="cell" x="487.5" y="96.0" width="13" height="13" rx="3" fill="#0e4429" style="animation-delay:0.448s" />
   <rect class="cell" x="487.5" y="112.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.462s" />
   <rect class="cell" x="487.5" y="128.0" width="13" height="13" rx="3" fill="#26a641" style="animation-delay:0.476s" />
-  <rect class="cell" x="487.5" y="144.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.490s" />
+  <rect class="cell" x="487.5" y="144.0" width="13" height="13" rx="3" fill="#0e4429" style="animation-delay:0.490s" />
   <rect class="cell" x="487.5" y="160.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.504s" />
-  <rect class="cell" x="503.5" y="64.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.434s" />
+  <rect class="cell" x="503.5" y="64.0" width="13" height="13" rx="3" fill="#0e4429" style="animation-delay:0.434s" />
   <rect class="cell" x="503.5" y="80.0" width="13" height="13" rx="3" fill="#39d353" style="animation-delay:0.448s" />
   <rect class="cell" x="503.5" y="96.0" width="13" height="13" rx="3" fill="#0e4429" style="animation-delay:0.462s" />
   <rect class="cell" x="503.5" y="112.0" width="13" height="13" rx="3" fill="#006d32" style="animation-delay:0.476s" />
@@ -381,12 +381,13 @@
   <rect class="cell" x="823.5" y="128.0" width="13" height="13" rx="3" fill="#0e4429" style="animation-delay:0.770s" />
   <rect class="cell" x="823.5" y="144.0" width="13" height="13" rx="3" fill="#0e4429" style="animation-delay:0.784s" />
   <rect class="cell" x="823.5" y="160.0" width="13" height="13" rx="3" fill="#0e4429" style="animation-delay:0.798s" />
-  <rect class="cell" x="839.5" y="64.0" width="13" height="13" rx="3" fill="#161b22" style="animation-delay:0.728s" />
+  <rect class="cell" x="839.5" y="64.0" width="13" height="13" rx="3" fill="#0e4429" style="animation-delay:0.728s" />
+  <rect class="cell" x="839.5" y="80.0" width="13" height="13" rx="3" fill="#0e4429" style="animation-delay:0.742s" />
   <text x="741.5" y="191.0" text-anchor="end" font-size="11" fill="#8B9DC3">Less</text>
   <rect x="751.5" y="183.0" width="13" height="13" rx="3" fill="#0e4429" />
   <rect x="767.5" y="183.0" width="13" height="13" rx="3" fill="#006d32" />
   <rect x="783.5" y="183.0" width="13" height="13" rx="3" fill="#26a641" />
   <rect x="799.5" y="183.0" width="13" height="13" rx="3" fill="#39d353" />
   <text x="822.5" y="191.0" font-size="11" fill="#8B9DC3">More</text>
-  <text x="430" y="217.0" text-anchor="middle" font-size="13" fill="#E2E8F0">232 contributions in the last year</text>
+  <text x="430" y="217.0" text-anchor="middle" font-size="13" fill="#E2E8F0">230 contributions in the last year</text>
 </svg>
